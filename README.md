@@ -1,4 +1,4 @@
-# Autonomous Robot Firmware (C++ / Arduino)
+# embedded-robotics-cpp-wokwi (C++ / Arduino)
 
 Progressive embedded systems and robotics firmware built from scratch in C++ and simulated in Wokwi. This repository documents the incremental development of control modules for an autonomous mobile robot, moving from basic sensor telemetry to state-machine navigation and serial command calibration.
 
